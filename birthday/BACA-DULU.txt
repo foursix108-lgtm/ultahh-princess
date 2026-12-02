@@ -1,0 +1,6 @@
+CARA HOSTING
+- Upload SELURUH isi folder ini (index.html + folder assets) ke hosting
+  (Netlify Drop, GitHub Pages, Vercel, dll). Jangan pisahkan index.html dari folder assets.
+- Ganti lagu: buka index.html, cari "BAGIAN LAGU", ubah  song: 'assets/music.mp3'
+  (taruh file lagu baru di folder assets, atau pakai link langsung ke file mp3).
+- Ganti foto buku / foto love: ada di bagian CONFIG yang sama (paling atas script).
